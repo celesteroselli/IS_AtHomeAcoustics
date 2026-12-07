@@ -1,0 +1,14 @@
+Glass = < 8 4 3 3 2 2 0 0 >
+Marble = < 1 1 1 1 2 2 0 0 >
+Plaster = < 1 1 2 3 4 5 0 0 >
+Wood door = < 14 10 6 8 10 10 0 0 >
+Metal = < 1 1 1 1 2 2 0 0 >
+Plastic = < 46 88 100 84 85 75 0 0 >
+Carpet = < 2 4 6 20 30 35 0 0 >
+Acoustic panel = < 65 100 100 90 95 80 0 0 >
+Concert chairs = < 49 66 80 88 82 70 0 0 >
+Wood paneling = < 28 22 17 9 10 11 0 0 >
+Wood floor = < 15 11 10 7 6 7 0 0 >
+Curtains = < 14 35 55 72 70 65 0 0 >
+Ceiling = < 2 2 3 4 5 5 0 0 >
+; End of materials

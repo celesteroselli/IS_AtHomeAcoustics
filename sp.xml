@@ -1,0 +1,130 @@
+<configuration workingdirectory="">
+  <simulation recepteurss_directory="Surface receiver/" recepteurss_filename="Sound level.csbin" recepteurss_cut_filename="rs_cut.csbin" receiversp_directory="Punctual receivers" receiversp_filename="Sound level.recp" receiversp_filename_adv="Advanced sound level.gap" cumul_filename="Total energy.recp" modelName="mesh.cbin" tetrameshFileName="tetramesh.mbin" abs_atmo_calc="1" enc_calc="1" direct_calc="0" trans_calc="1" computation_method="0" output_recp_bysource="0" output_recs_byfreq="1" trans_epsilon="5" nbparticules="150000" nbparticules_rendu="0" random_seed="0" rayon_recepteurp="0.310000002384186" duree_simulation="10" surf_receiv_method="0" pasdetemps="0.00999999977648258" intensity_filename="Intensity vector.rpi" intensity_folder="Intensity animation" intensity_rp_filename="Receiver intensity.gabe" stats_filename="SPPS particle statistics.gabe" particules_directory="Particles/" particules_filename="particles.pbin" directivities_directory="loudspeakers/">
+    <freq_enum>
+      <bfreq freq="20000" docalc="0" />
+      <bfreq freq="16000" docalc="0" />
+      <bfreq freq="12500" docalc="0" />
+      <bfreq freq="10000" docalc="0" />
+      <bfreq freq="8000" docalc="0" />
+      <bfreq freq="6300" docalc="0" />
+      <bfreq freq="5000" docalc="0" />
+      <bfreq freq="4000" docalc="1" />
+      <bfreq freq="3150" docalc="0" />
+      <bfreq freq="2500" docalc="0" />
+      <bfreq freq="2000" docalc="1" />
+      <bfreq freq="1600" docalc="0" />
+      <bfreq freq="1250" docalc="0" />
+      <bfreq freq="1000" docalc="1" />
+      <bfreq freq="800" docalc="0" />
+      <bfreq freq="630" docalc="0" />
+      <bfreq freq="500" docalc="1" />
+      <bfreq freq="400" docalc="0" />
+      <bfreq freq="315" docalc="0" />
+      <bfreq freq="250" docalc="1" />
+      <bfreq freq="200" docalc="0" />
+      <bfreq freq="160" docalc="0" />
+      <bfreq freq="125" docalc="1" />
+      <bfreq freq="100" docalc="0" />
+      <bfreq freq="80" docalc="0" />
+      <bfreq freq="63" docalc="0" />
+      <bfreq freq="50" docalc="0" />
+    </freq_enum>
+  </simulation>
+  <surface_absorption_enum>
+    <type_surface id="10000" masse_volumique="0" resistivite="100000" side_material="1">
+      <bfreq freq="20000" absorb="0.110932111740112" diffusion="0" loi="0" />
+      <bfreq freq="16000" absorb="0.110932111740112" diffusion="0" loi="0" />
+      <bfreq freq="12500" absorb="0.110932111740112" diffusion="0" loi="0" />
+      <bfreq freq="10000" absorb="0.110932111740112" diffusion="0" loi="0" />
+      <bfreq freq="8000" absorb="0.110932111740112" diffusion="0" loi="0" />
+      <bfreq freq="6300" absorb="0.110932111740112" diffusion="0" loi="0" />
+      <bfreq freq="5000" absorb="0.110932111740112" diffusion="0" loi="0" />
+      <bfreq freq="4000" absorb="0.110932111740112" diffusion="0" loi="0" />
+      <bfreq freq="3150" absorb="0.107345513999462" diffusion="0" loi="0" />
+      <bfreq freq="2500" absorb="0.103875726461411" diffusion="0" loi="0" />
+      <bfreq freq="2000" absorb="0.100525572896004" diffusion="0" loi="0" />
+      <bfreq freq="1600" absorb="0.097299337387085" diffusion="0" loi="0" />
+      <bfreq freq="1250" absorb="0.0937302112579346" diffusion="0" loi="0" />
+      <bfreq freq="1000" absorb="0.0905039757490158" diffusion="0" loi="0" />
+      <bfreq freq="800" absorb="0.11621118336916" diffusion="0" loi="0" />
+      <bfreq freq="630" absorb="0.143732681870461" diffusion="0" loi="0" />
+      <bfreq freq="500" absorb="0.17035785317421" diffusion="0" loi="0" />
+      <bfreq freq="400" absorb="0.186415404081345" diffusion="0" loi="0" />
+      <bfreq freq="315" absorb="0.203606203198433" diffusion="0" loi="0" />
+      <bfreq freq="250" absorb="0.220237135887146" diffusion="0" loi="0" />
+      <bfreq freq="200" absorb="0.239579305052757" diffusion="0" loi="0" />
+      <bfreq freq="160" absorb="0.258921474218369" diffusion="0" loi="0" />
+      <bfreq freq="125" absorb="0.280319422483444" diffusion="0" loi="0" />
+      <bfreq freq="100" absorb="0.280319422483444" diffusion="0" loi="0" />
+      <bfreq freq="80" absorb="0.280319422483444" diffusion="0" loi="0" />
+      <bfreq freq="63" absorb="0.280319422483444" diffusion="0" loi="0" />
+      <bfreq freq="50" absorb="0.280319422483444" diffusion="0" loi="0" />
+    </type_surface>
+    </surface_absorption_enum>
+  <condition_atmospherique absatmo="0" pression="101325" alog="0" blin="0" humidite="50" z0="0.0199999995529652" lst_soltype="1" disable_absatmo_computation="0" temperature="20" />
+  <subdomains />
+  <recepteurss />
+  <sources>
+    <source id="224" name="Source 1" x="28" y="0" z="0.300000011920929" u="1" v="1" w="1" directivite="0" delay="0">
+      <bfreq freq="20000" db="-6.85957956314087" />
+      <bfreq freq="16000" db="-7.85957956314087" />
+      <bfreq freq="12500" db="-8.85957908630371" />
+      <bfreq freq="10000" db="-9.85957908630371" />
+      <bfreq freq="8000" db="-10.8595790863037" />
+      <bfreq freq="6300" db="-11.8595790863037" />
+      <bfreq freq="5000" db="-12.8595790863037" />
+      <bfreq freq="4000" db="-13.8595790863037" />
+      <bfreq freq="3150" db="-14.8595790863037" />
+      <bfreq freq="2500" db="-15.8595790863037" />
+      <bfreq freq="2000" db="-16.8595790863037" />
+      <bfreq freq="1600" db="-17.8595790863037" />
+      <bfreq freq="1250" db="-18.8595790863037" />
+      <bfreq freq="1000" db="-19.8595790863037" />
+      <bfreq freq="800" db="-20.8595790863037" />
+      <bfreq freq="630" db="-21.8595790863037" />
+      <bfreq freq="500" db="-22.8595790863037" />
+      <bfreq freq="400" db="-23.8595790863037" />
+      <bfreq freq="315" db="-24.8595790863037" />
+      <bfreq freq="250" db="-25.8595790863037" />
+      <bfreq freq="200" db="-26.8595790863037" />
+      <bfreq freq="160" db="-27.8595790863037" />
+      <bfreq freq="125" db="-28.8595790863037" />
+      <bfreq freq="100" db="-29.8595790863037" />
+      <bfreq freq="80" db="-30.8595790863037" />
+      <bfreq freq="63" db="-31.8595790863037" />
+      <bfreq freq="50" db="-32.8595809936523" />
+    </source>
+  </sources>
+  <recepteursp>
+    <recepteur_ponctuel id="63" name="Receiver 1" lbl="Receiver 1" x="29" y="0" z="0.300000011920929" u="0" v="0" w="1">
+      <bfreq freq="20000" db="-6.85957956314087" />
+      <bfreq freq="16000" db="-7.85957956314087" />
+      <bfreq freq="12500" db="-8.85957908630371" />
+      <bfreq freq="10000" db="-9.85957908630371" />
+      <bfreq freq="8000" db="-10.8595790863037" />
+      <bfreq freq="6300" db="-11.8595790863037" />
+      <bfreq freq="5000" db="-12.8595790863037" />
+      <bfreq freq="4000" db="-13.8595790863037" />
+      <bfreq freq="3150" db="-14.8595790863037" />
+      <bfreq freq="2500" db="-15.8595790863037" />
+      <bfreq freq="2000" db="-16.8595790863037" />
+      <bfreq freq="1600" db="-17.8595790863037" />
+      <bfreq freq="1250" db="-18.8595790863037" />
+      <bfreq freq="1000" db="-19.8595790863037" />
+      <bfreq freq="800" db="-20.8595790863037" />
+      <bfreq freq="630" db="-21.8595790863037" />
+      <bfreq freq="500" db="-22.8595790863037" />
+      <bfreq freq="400" db="-23.8595790863037" />
+      <bfreq freq="315" db="-24.8595790863037" />
+      <bfreq freq="250" db="-25.8595790863037" />
+      <bfreq freq="200" db="-26.8595790863037" />
+      <bfreq freq="160" db="-27.8595790863037" />
+      <bfreq freq="125" db="-28.8595790863037" />
+      <bfreq freq="100" db="-29.8595790863037" />
+      <bfreq freq="80" db="-30.8595790863037" />
+      <bfreq freq="63" db="-31.8595790863037" />
+      <bfreq freq="50" db="-32.8595809936523" />
+    </recepteur_ponctuel>
+  </recepteursp>
+  <encombrement_enum />
+</configuration>
