@@ -1,4 +1,4 @@
-# Build I-Simpa geometry for the selected room
+# TASK: Build I-Simpa geometry for the selected room
 
 Use the room folder named by the user. Read its room.md and inspect its input files before making architectural decisions. Keep original files untouched. Run commands in the starter's activated Python environment. Start a fresh numbered work folder under that room for each attempt. Save the actual repair script and transforms there so this room can be rebuilt.
 
